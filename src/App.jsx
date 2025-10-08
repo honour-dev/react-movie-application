@@ -2,7 +2,7 @@ import React from 'react'
 
 const App = () => {
   return (
-    <div className='text-2xl'>react movie application</div>
+    <div className=''>react movie application</div>
   )
 }
 
